@@ -54,7 +54,7 @@ Older project-specific notes (3D city film, web-product promo) are kept by the m
 
 ## VC9 · 2026-10-18 · verified · topics: captions, korean
 
-- Finding: 자막 규격을 추측해서 작게·왼쪽 정렬·다른 색으로 만들었다가 지적됨. 표준: 위에서 1420px 가운데, Pretendard 900, 100px, 흰 글씨 + 검정 테두리 14px(paint-order: stroke fill), 강조 노랑 #FFC93C · 빨강 #FF4D5E, 1~2어절씩. 예전 124px / 1330px 규격은 폐기.
+- Finding: 자막 규격을 추측해서 작게·왼쪽 정렬·다른 색으로 만들었다가 지적됨. 표준: 위에서 1250px 가운데(2026-11-26 대표: 1420px 은 휴대폰에서 인스타·틱톡 아래 설명·버튼에 가려져 올림 — 고객별 style.caption_pos 로 1150·1050 까지 더 올릴 수 있음), Pretendard 900, 100px, 흰 글씨 + 검정 테두리 14px(paint-order: stroke fill), 강조 노랑 #FFC93C · 빨강 #FF4D5E, 1~2어절씩. 예전 124px / 1330px 규격은 폐기.
 - Evidence: skills_top5 릴스.
 
 ## VC10 · 2026-10-19 · verified · topics: captions, hook, cta
@@ -118,7 +118,7 @@ Older project-specific notes (3D city film, web-product promo) are kept by the m
 ## VC21 · 2026-10-22 · verified · topics: concept, craft, typography, rhythm, sound, 3d, shorts
 
 - Finding: 대표 레퍼런스(sample_venturecraft_bgm, 30초, 내레이션 없음)가 "목소리가 없어도 엄청 간지 난다"는 기준. 분석 결과 3D나 큰 카메라가 아니라: ① 영상 전체를 한 컨셉(설계 도면)으로 고정 — 모서리 브래킷, 상단 'SHEET 01 — 문제' 표기, 하단 타이틀 블록(PROJECT/DRAWN BY/경과 타이머 00:03/00:30)이 끝까지 유지 ② 글자가 주인공 — 별도 자막 띠 없이 화면 중앙 큰 제목이 마스크로 올라오고, 외곽선→채움, 슬롯처럼 도는 숫자, 밑줄 긋기 ③ 멈춤 없는 연쇄 동작 — 체크리스트가 떨어지고→줄 긋고→날아감, 폰이 선으로 그려지고→채워짐 ④ 단일 브랜드 색(남색 + 금색 하나) ⑤ 129 BPM, -11 LUFS로 꽉 찬 음악.
-- Do: 영상마다 컨셉 하나(도면·관제 콘솔·신문·영수증·지도·차트 리포트 등 주제에 맞게, 최근 7일과 다르게)를 정하고 그 컨셉의 프레임(HUD)을 처음부터 끝까지 고정. 내레이션이 없으면 자막 띠 대신 화면 타이포가 문장을 전달(1420px 자막 규격은 내레이션 있을 때만). 모든 장면은 '등장→변형→퇴장' 세 단계 연쇄. 요소 등장 간격 0.07~0.15초. BPM 132~145, 영상 18~24초(레퍼런스보다 1.3배 빠르게), 완성본 -11 LUFS. 3D는 컨셉에 맞을 때만(필수 아님). 장면 전환은 컨셉에 맞는 한 가지 방식(도면이면 금색 라인 스윕, 콘솔이면 채널 전환 플리커)으로 통일.
+- Do: 영상마다 컨셉 하나(도면·관제 콘솔·신문·영수증·지도·차트 리포트 등 주제에 맞게, 최근 7일과 다르게)를 정하고 그 컨셉의 프레임(HUD)을 처음부터 끝까지 고정. 내레이션이 없으면 자막 띠 대신 화면 타이포가 문장을 전달(자막 규격은 내레이션 있을 때만). 모든 장면은 '등장→변형→퇴장' 세 단계 연쇄. 요소 등장 간격 0.07~0.15초. BPM 132~145, 영상 18~24초(레퍼런스보다 1.3배 빠르게), 완성본 -11 LUFS. 3D는 컨셉에 맞을 때만(필수 아님). 장면 전환은 컨셉에 맞는 한 가지 방식(도면이면 금색 라인 스윕, 콘솔이면 채널 전환 플리커)으로 통일.
 - Evidence: 레퍼런스 프레임·음악 분석(2026-10-22), v3(3D 위주) 반려 → v4(관제 콘솔 컨셉, 140 BPM, 20초).
 
 ## VC22 · 2026-10-22 · verified · topics: sound, music, continuity, camera, 3d, concept, shorts

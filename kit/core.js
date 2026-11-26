@@ -60,9 +60,11 @@ const K = (() => {
       for (let i = 0; i < im.data.length; i += 4) { const v = r() * 255; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; } g.putImageData(im, 0, 0); tiles.push(c); }
     return function grain(dst, t, amt = .06) { const c = tiles[Math.floor(t * 30) % n]; dst.save(); dst.globalAlpha = amt; dst.globalCompositeOperation = 'overlay'; const p = dst.createPattern(c, 'repeat'); dst.fillStyle = p; dst.fillRect(0, 0, w, h); dst.restore(); };
   }
-  // 자막 (내레이션 있을 때만 — SHORTS_CRAFT 자막 규격): 위에서 1420px 가운데, Pretendard 900 100px, 흰 글씨 + 검정 14px 테두리
+  // 자막 (내레이션 있을 때만 — SHORTS_CRAFT 자막 규격): 위에서 1250px 가운데(고객 설정 style.caption_pos → window.CAPTION_Y), Pretendard 900 100px, 흰 글씨 + 검정 14px 테두리
+  //   2026-11-26 대표: 1420px 은 휴대폰에서 인스타·틱톡 아래 설명·버튼(화면 아래 약 25%)에 가려짐 → 1250px 으로 올림
   //   *노랑 강조* · !빨강 경고!  /  t = 이 자막이 뜬 뒤 지난 시간(초, 짧게 '톡' 튀어나옴)
-  function caption(g, text, t = 1, { y = 1420, size = 100, maxW = 960 } = {}) {
+  const CAPTION_Y = () => (typeof window !== 'undefined' && Number(window.CAPTION_Y)) || 1250;
+  function caption(g, text, t = 1, { y = CAPTION_Y(), size = 100, maxW = 960 } = {}) {
     if (!text) return;
     const segs = []; const re = /\*([^*]+)\*|!([^!]+)!|([^*!]+)/g; let m;
     while ((m = re.exec(text))) segs.push(m[1] ? [m[1], '#FFC93C'] : m[2] ? [m[2], '#FF4D5E'] : [m[3], '#FFFFFF']);
